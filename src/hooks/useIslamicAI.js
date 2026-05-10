@@ -1,6 +1,6 @@
 import { useState, useCallback, useRef } from "react";
 
-const API_URL = "http://localhost:8000/api/ask";
+const API_URL = "https://zikh-nurai-backend.hf.space/api/ask";
 
 export function useIslamicAI() {
   const [isLoading, setIsLoading] = useState(false);
